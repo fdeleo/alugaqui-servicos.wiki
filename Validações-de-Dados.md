@@ -1,6 +1,7 @@
 Definição das restrições dos dados no sistema para serem validados.
 
-As validações devem ocorrer, sempre que possível, nas 3 etapas:  
+As validações devem ocorrer, sempre que possível, nas 3 etapas:    
+
   1 - Interfaces (Web / Mobile)  
   2 - Serviços (Backend)  
   3 - Base de Dados (DB)  
